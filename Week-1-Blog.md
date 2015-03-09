@@ -7,12 +7,12 @@
 </p>
 
 <p>
-    First, I developed a simple <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week1/html/Exp2.html">html form</a> with all the basic tags like input and div. 
+    First, I developed a simple <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week1/html/Exp2.html" target="_blank">html form</a> with all the basic tags like input and div. 
     At this time we have not been introduced to CSS. 
     The form looks very basic. 
     After learning CSS, I started provding different styles, colors, links to my websites. I was able to use
-    different CSS property like <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week1/html/Exp3.html">
-    padding, margin, text-color, border </a> etc. Later, I learned properties like <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week1/html/Exp4.html">
+    different CSS property like <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week1/html/Exp3.html" target="_blank">
+    padding, margin, text-color, border </a> etc. Later, I learned properties like <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week1/html/Exp4.html" target="_blank">
     transform,
     transition and opacity</a> which can be used to provide beautiful effects. I developed some websites using these properties as part
     of week 1 coding. Also, I have developed a website using video and audio property of HTML 5.
