@@ -14,24 +14,24 @@
 
 <p> I have created a student database and did all my experiments using the same database.
     Since MongoDB is a new topic to me, As my first experiment I have explained some concepts about MongoDB and Mongoose.
-    <a href="../experiments/week7/Exp1/Introduction.html" target="_blank"> Experiment 1. </a>
+    <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week7/Exp1/Introduction.html" target="_blank"> Experiment 1. </a>
 
     I developed an Experiment to show INSERT operation using MongoDB, MongooseJs and Open Shift server in
-    <a href="../experiments/week7/Exp2/MongoDB_Insert.html" target="_blank"> Experiment 2. </a> 
+    <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week7/Exp2/MongoDB_Insert.html" target="_blank"> Experiment 2. </a> 
 
     In my third experiment, I have shown how to find / Select data from MongoDB. Here is the link to
-    <a href="../experiments/week7/Exp3/MongoDB_Find.html" target="_blank"> Experiment 3. </a> 
+    <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week7/Exp3/MongoDB_Find.html" target="_blank"> Experiment 3. </a> 
     
     In my fourth experiment, I have shown how to take count of data present in MongoDB. Link to experiment is here 
-    <a href="../experiments/week7/Exp4/MongoDB_Count.html" target="_blank"> Experiment 4. </a> 
+    <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week7/Exp4/MongoDB_Count.html" target="_blank"> Experiment 4. </a> 
 
     In my fifth experiment, I have show how to delete / remove data from MongoDB. Here is the link to
-    <a href="../experiments/week7/Exp5/MongoDB_Delete.html" target="_blank"> Experiment 5 here. </a>    
+    <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week7/Exp5/MongoDB_Delete.html" target="_blank"> Experiment 5 here. </a>    
 
 Then I developed a form using MongoDB as a backend. Only insert and delete operations are allowed in this form.
     Remember, last week I did almost same experiment but I was using local array for that purpose. In this 
     experiment I am using MogonDB. Here is the link.
-    <a href="../experiments/week7/Exp6/MongoDB_OpenShift.html" target="_blank"> Experiment 6 here. </a> 
+    <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week7/Exp6/MongoDB_OpenShift.html" target="_blank"> Experiment 6 here. </a> 
 </p>
 
 <p>
