@@ -6,7 +6,7 @@
     to develop some websites </a>. It was a very fun experience. 
 </p>
 
-<p> First, I developed a simple Responsive <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week2/html/Exp4.html">webpage</a>. I used both the technology
+<p> First, I developed a simple Responsive <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week2/html/Exp4.html" target="_blank">webpage</a>. I used both the technology
     in this webpage i.e. Bootstrap and Responsive webpage. Another example of responsive webpage is 
     <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week2/html/Exp5.html">here.</a>
     I felt really good after learing these new skills.
