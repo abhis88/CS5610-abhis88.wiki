@@ -24,7 +24,7 @@
 
 <p>
     Link to the Project Introduction Page.
-    <a href="../experiments/project_experiment/Exp1/Project_Topic.html" target="_blank"><u>Click Here</u></a>
+    <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/project_experiment/Exp1/Project_Topic.html" target="_blank"><u>Click Here</u></a>
 </p>
 
 <p>
