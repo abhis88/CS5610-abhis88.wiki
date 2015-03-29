@@ -1,5 +1,5 @@
 <h3>
-    WEEK 1 : HTML Basics and Cascading Style Sheet
+    WEEK 01 : HTML Basics and Cascading Style Sheet
 </h3>
 <p>
     During first week of "Web Development" Course, I mainly learned two technologies i.e. HTML and Cascading Style Sheets (CSS).
