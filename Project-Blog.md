@@ -1,4 +1,4 @@
-<h3>WEEK 8 : Project Introduction </h3>
+<h3>Project Introduction </h3>
 <p>I will be developing a website that will facilitate the future travellers around the world. <b>Project Name - Traveller's Guide</b></p>
 
 <p>The main idea is to have following things on my website.</p>
