@@ -1,5 +1,5 @@
 <h3>
-    WEEK 2 : Responsive Webpage, BootStrap CSS and Basic JavaScript
+    WEEK 02 : Responsive Webpage, BootStrap CSS and Basic JavaScript
 </h3>
 <p>
     In the last few days, we have been taught about Responsive webpages and BootStrap CSS. After learning the basics, I tried
