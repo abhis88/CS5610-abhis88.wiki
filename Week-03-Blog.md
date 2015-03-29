@@ -1,5 +1,5 @@
 <h3>
-    WEEK 3 : JQuery Experiments
+    WEEK 03 : JQuery Experiments
 </h3>
 <p>
     After learning HTML and CSS, In the last week, we have been taught JQUERY and JQUERY UI. 
