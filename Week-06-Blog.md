@@ -1,5 +1,5 @@
 <h3>
-    WEEK 6 : Node JS and Open Shift
+    WEEK 06 : Node JS and Open Shift
 </h3>
 <p>
     This week needed more focus than other previous weeks. During this week, I get to know about Express Server,
