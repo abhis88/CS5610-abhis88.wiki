@@ -1,5 +1,5 @@
 <h3>
-    WEEK 7 : MongoDB, Mongoose JS and Open Shift
+    WEEK 07 : MongoDB, Mongoose JS and Open Shift
 </h3>
 <p>
     I get to know three tools this week and they are MongoDB, Mongoose JS and Open Shift.
