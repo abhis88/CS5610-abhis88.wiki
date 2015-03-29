@@ -1,15 +1,14 @@
 <h3>Project Introduction </h3>
-<p>I will be developing a website that will facilitate the future travellers around the world. <b>Project Name - Traveller's Guide</b></p>
+
+<p>I will be developing a website that will facilitate the future travellers around the world. <b>Project Name - Travel Guide</b></p>
 
 <p>The main idea is to have following things on my website.</p>
 
 <ul>
-    <li>Flight tracking system.</li>
-    <li>Current traffic tracking system.</li>
-    <li>Cheap Hotel information</li>
-    <li>City guide system</li>
-    <li>Navigation Map system.</li>
-    <li>Nearest Taxi station.</li>
+    <li>Travel related information</li>
+    <li>Tour information</li>
+    <li>Route information</li>
+    <li>Weather information</li>
 </ul>
 
 <p>Technologies to be used:</p>
@@ -28,13 +27,13 @@
 </p>
 
 <p>
-    For this project to come into reality, I will be doing some experiments soon. Experiments may include
-    playing with various travel related API's. Also, I will try to create a profile based webpages unique to
-    each indiviual.
+    For this project to come become reality, I will be doing some experiments soon. Experiments may include
+    playing with various travel related API's. Also, I will try to create a profile based pages which will be unique to each individual.
 </p>
 <p>In next few weeks, all my experiments will be based on project related. Stay tuned !</p>
 
-<h3>WEEK 10 : Project Related Experiments </h3>
+<h3>More Project Related Experiments </h3>
+
 <p>This week I have tried to develop some experiments which will be useful for my project. The experiments ranges from
     simple css to carousel to API and Json objects.
 <p>
