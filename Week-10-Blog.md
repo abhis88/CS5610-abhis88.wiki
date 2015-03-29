@@ -1,13 +1,34 @@
-Since my project is on flight related information around the United States, I have developed some experiments based on it.
+<h3>WEEK 10 : Project Related Experiments </h3>
+<p>This week I have tried to develop some experiments which will be useful for my project. The experiments ranges from
+    simple css to carousel to API and Json objects.
+<p>
+    In my first experiment, I have used CSS to develop my Project Homepage header and logo. You can see the demo 
+    by clicking <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week10/Exp1/p_homepage_title.html" target="_blank"> here (Project Homepage Header)</a>.
+</p>
 
-I will be having lots of pictures on my website thus I thought to implement carousel. Carousel will make website look good.
+<p>
+    Second Experiment is the extension of the first one. I have added carousel which I have developed last week to my Project
+    Homepage. You can see the demo by clicking <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week10/Exp2/p_homepage_carousel.html" target="_blank">
+     here (Project Homepage Header and Carousel)</a>. 
+    Moreover, I need to put more information on my Homepage so I decided to further extend the webpage and have added a 
+    beautiful icons in lower part of the homepage. This is my third experiment and you can see the demo by clicking
+    <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week10/Exp3/p_homepage_demo.html" target="_blank"> here (Project Homepage Header, Carousel and more content and UI)</a>.
+</p>
 
-Apart from pictures there will be lots of dropdowns to select the cities and dates. Thus I have implemented dropdowns. I tried to implement almost all types of dropdowns available.
+<p>
+    Since this project depends on the input values taken from website user in the form of dropdowns or autocomplete, I
+    decided to further extend my week9 autocomplete experiments to have full autocomplete using json and not without arrays.
+    You can see the demo by clicking
+    <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week10/Exp5/p_autocomplete_city.html" target="_blank"> here (Autocomplete using JSON)</a> 
+</p>
 
-Moreover, Since it is a Travel related project thus I have implemented Google Map to help other to find location etc.
+<p>
+    In addition, I will be using an API to fetch data from the source as a JSON object. So, I tried to check whether 
+    the source is returning proper JSON object or not. You can see the demo by clicking
+    <a href="http://net4.ccs.neu.edu/home/abhis88/experiments/week10/Exp6/p_json_object.html" target="_blank"> here (API JSON Object)</a>.
+</p>
 
-In this project user will be required to fill lots of information like soure and destination information, profile information, thus I have developed a Autocomplete to help user to fill there data easily.
-
-Also, I have implemented some checks on Autocomplete. For example, source and destination cannot be same.
-
-I am trying to implement the individual modules of project as part of the experiment. In future, I will be implementing experiments related to MEAN Stack. Stay tuned !!
+<p>
+    In coming week, I will be implementing Login / SignUp modules. Also, I will fetch data from API and will try to play with it.
+    Stay tuned !
+</p>
