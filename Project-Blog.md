@@ -65,7 +65,7 @@
      on Autocomplete. For example, source and destination cannot be same.
 </p>
 
-<h3>More Project Related Experiments </h3>
+<h3>WEEK 10 - Project Experiments</h3>
 
 <p>I am trying to implement the individual project modules as part of the experiment. In future, I will be implementing
     experiments related to MEAN Stack. Stay tuned !!</p>
@@ -103,7 +103,7 @@
     Stay tuned !
 </p>
 
-<h3>More Project Related Experiments </h3>
+<h3>WEEK 11 - Project Experiments </h3>
 <p>I have implemented more experiments which may be helpful in my project.
 <p>
     First Experiment is a Sign In page. This page is used for login purpose.
