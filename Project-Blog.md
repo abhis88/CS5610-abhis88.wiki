@@ -143,3 +143,5 @@ a demo version on the OpenShift server which can be accessed by clicking <a href
 <p>
     Stay tuned for more updates !
 </p>
+
+<h4> Complete the project, you can see the details here.</h4> <a href="http://travelguide-abhis88.rhcloud.com" target="_blank"><b>TRAVEL GUIDE</b></a>
