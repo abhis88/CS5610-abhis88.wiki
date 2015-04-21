@@ -1,14 +1,14 @@
 <h3>Project Introduction - <a href="http://travelguide-abhis88.rhcloud.com" target="_blank"><b>TRAVEL GUIDE</b></a></h3>
 
-<p>I will be developing a website that will facilitate the future travellers around the world. <b>Project Name - Travel Guide</b></p>
+<p>I will be developing a website that will facilitate the future travellers around the world. <b>Project Name - <a href="http://travelguide-abhis88.rhcloud.com" target="_blank">Travel Guide</a></b></p>
 
 <p>The main idea is to have following things on my website.</p>
 
 <ul>
-    <li>Travel related information</li>
-    <li>Tour information</li>
-    <li>Route information</li>
+    <li>Route information from one place to another</li>
     <li>Weather information</li>
+    <li>Login / Register functionality with options to save details</li>
+    <li> MEAN Stack technology </li>
 </ul>
 
 <p>Technologies to be used:</p>
