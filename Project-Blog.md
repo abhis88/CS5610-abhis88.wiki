@@ -1,4 +1,4 @@
-<h3>Project Introduction - <a href="http://travelguide-abhis88.rhcloud.com"><b>TRAVEL GUIDE</b></a></h3>
+<h3>Project Introduction - <a href="http://travelguide-abhis88.rhcloud.com" target="_blank"><b>TRAVEL GUIDE</b></a></h3>
 
 <p>I will be developing a website that will facilitate the future travellers around the world. <b>Project Name - Travel Guide</b></p>
 
